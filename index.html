@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1A2B" />
+  <title>FieldAssist GT App · SmartReorder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Demo bar (hidden on small screens / can be toggled) -->
+  <div id="demoBar" class="demo-bar">
+    <span class="demo-bar__title">FieldAssist GT · SmartReorder</span>
+    <div class="demo-bar__btns">
+      <button data-demo="login">▶ Login</button>
+      <button data-demo="route">Route</button>
+      <button data-demo="push">Push (OT003)</button>
+      <button data-demo="credit">Credit hold (OT004)</button>
+      <button data-demo="empty">New outlet (OT024)</button>
+      <button data-demo="analytics">Analytics</button>
+      <button data-demo="offline" id="offlineBtn">Go offline</button>
+    </div>
+  </div>
+
+  <!-- Device frame for desktop; full-bleed on mobile -->
+  <div class="device">
+    <div class="device__frame">
+      <div id="app" class="app" aria-live="polite"></div>
+      <!-- Bottom sheets render inside the device frame -->
+      <div id="sheetHost"></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/intelligence.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
